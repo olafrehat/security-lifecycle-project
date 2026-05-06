@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Vulnerable Web App</title>
+</head>
+<body>
+
+<h1>Vulnerable Web Application</h1>
+
+<h2>XSS Test</h2>
+<form action="/search">
+  <input name="q" placeholder="Enter search">
+  <button>Search</button>
+</form>
+
+<h2>Command Injection</h2>
+<form action="/check-system">
+  <input name="cmd" placeholder="Enter command">
+  <button>Run</button>
+</form>
+
+<h2>File Upload</h2>
+<form action="/upload-report" method="POST" enctype="multipart/form-data">
+  <input type="file" name="report">
+  <button>Upload</button>
+</form>
+
+</body>
+</html>
